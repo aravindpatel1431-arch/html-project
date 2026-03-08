@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav {
+            background-color: aquamarine;
+            height: 70px;
+            padding: 20px;
+            display: flex;
+        }    
+        .nav p {
+            color: blue;
+            text-align: right;
+            text-decoration: none;
+        }
+        body {
+            background-image: url('static/img/ai.jpg');
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: "Times New Roman", serif;
+
+        }
+        .footer {
+            height: 300px;
+            background-color: blue;
+        }
+        .footer iframe {
+            height: 100%;
+            width:400%;
+        }
+        .contact {
+            display: block;
+            text-align: center;
+            padding: 20px;
+            margin: 100px;
+            background-color: pink;
+
+        }
+        .contact h1 {
+            padding: 20px;
+            text-align: center;
+            color: blue;
+        }
+        a:link {
+            color: blue;
+            text-decoration: none;
+        }
+        a:visited {
+            color: purple;
+        }
+        a:active {
+            color: orange;
+        }
+        a {
+            padding: 5px 10px;
+            background-color: transparent;
+            transition: background 0.3s;
+
+        }
+        a:hover {
+            background-color: #f0f0f0;
+            border-radius: 5px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            text-decoration: none;
+            display: inline;
+            margin-right: 20px;
+        }
+        .hero-row {
+            display: flex;
+
+        }
+        .hero-col-1 {
+            flex: 1;
+            text-align: left;
+        }
+        .hero-col-2 {
+            flex: 3;
+            text-align: right;
+            margin-right: 20px;
+            
+
+        }
+        .hero {
+            background-image: url('static/img/1.webp');
+            /*background-image: linear-gradient(to right, #667eea, #764ba2); */
+            background-color: aqua;
+            background: linear-gradient(45deg, pink, green);
+            text-align:right;
+            display: flex;
+            padding: 30px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-size: contain;
+        }
+        .hero h1 {
+            font-size: xx-large;
+            text-align: center;
+            text-shadow: 0 0 10px #fff, 0 0 20px #f48ee7d4;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <h1>MS</h1>
+        <ul>
+            <li><a href="#hero">HOME</a></li>
+            <li><a href="#project">ABOUT</a></li>
+            <li><a href="#conatct">CONATCT</a></li>
+        </ul>
+    </div>
+        <div class="hero">
+           <h1 align="center">PORTFOLIO</h1>
+
+            <div class="hero-row">
+
+                <div class="hero-col-1">
+
+                    <img src="static/img/p1.png" height="300" width="300">
+                </div> 
+                  <div class="col-2">
+
+                    <h3>ADARSH TIWARI</h3>
+                    <h2>EMAIL:adarshtiwarics2001@gmaiol.com</h2>
+                    <h3>contact:8174996789</h3>
+                  </div> 
+            </div>
+        </div> 
+    
+    <DIV>
+        <h1 id="about_section">ABOUT</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Similique molestias distinctio consectetur molestiae
+             libero velit culpa magnam necessitatibus nisi at.
+              Voluptatem et eligendi quisqua
+            m accusantium sint deleniti fugit illum fuga?
+        </p>
+        <hr>
+    </DIV>
+    <div class="pr_section">
+        <ul>
+            <li>Firstr item</li>
+            <li>Second item</li>
+            <li>Third item</li>
+        </ul>
+
+        <ol type="i">
+            <li>Firstr item</li>
+            <li>Second item</li>
+            <li>Third item</li>
+        </ol>
+        <h2>HTML Terms</h2>
+        <dl>
+            <dt>HTML</dt>
+            <dd>Hyper Text Language</dd>
+
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheet</dd>
+        </dl>
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>Alice</td>
+                <td>25</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>20</td>
+            </tr>
+        </table>
+    </div>
+    <div>
+        <h1 align="center">PROJECTS</h1>
+        <img src="static/img/pr1.jpg" height="300" width="300">
+         <img src="static/img/pr1.jpg" height="300" width="300">
+          <img src="static/img/pr1.jpg" height="300" width="300">
+           <img src="static/img/pr1.jpg" height="300" width="300">
+    </div>
+    <div class="contact" id="co0ntact">
+        <h1>Contact us</h1>
+        <form action="day1.html" method="GET" target="_blank">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <button type="submit">Submit</button>
+
+        </form>
+        <a href="#">this is for testing</a><br>
+
+        <a href="#">this is for teeesting</a>
+    </div>
+    
+    <hr>
+    <br>
+     <!--<picture>
+        <source srcset ="static/img/1.webp" type="image"> 
+        <source srcset ="static/img/ai.jpg" media="(max-width:600px)">
+        <source srcset ="static/img/b1.jpg" media="(min-width:600px)">
+        <img src="static/img/bg1.png" alt="Product showcase">
+    </picture>--> 
+    <div claSS="footer">
+    <i frame src="static/doc/ai.jpg" frameborder="1"></i>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3582.5918644895905!2d91.72161537533282!3d26.11223839403196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375a5c6504d45881%3A0x1029dcdedc3e79db!2sRoyal%20Global%20University!5e0!3m2!1sen!2sin!4v1772516584026!5m2!1sen!2sin" width="560" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </div>
+</body>
+</html>

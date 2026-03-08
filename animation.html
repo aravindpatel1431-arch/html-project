@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+width:100px;
+height:100px;
+background:blue;
+
+animation: move 4s infinite alternate;
+}
+
+@keyframes move{
+
+0%{
+transform:translateX(0);
+}
+
+50%{
+transform:translateX(200px);
+background:red;
+}
+
+100%{
+transform:translateX(0);
+}
+
+}
+.box-2 {
+width:120px;
+height:120px;
+background:purple;
+border-radius:30%;
+
+animation:spin 3s linear infinite;
+}
+
+@keyframes spin{
+
+from{
+transform:rotate(0deg);
+}
+
+to{
+transform:rotate(360deg);
+}
+
+}
+.loader{
+width:50px;
+height:50px;
+border:6px solid gray;
+border-top:6px solid blue;
+border-radius:50%;
+
+animation:loading 1s linear infinite;
+}
+
+@keyframes loading{
+
+0%{
+transform:rotate(0deg);
+}
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+    <div class="box-2"></div>
+    <div class="loader"></div>
+
+</body>
+</html>

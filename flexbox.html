@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .row {
+            display: flex;
+            
+        }
+        .column {
+            height: 150px;
+            width: 200px;
+            margin: 5px;
+            background-color: rgb(4, 99, 99);
+        }
+        .parent {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: rgb(173, 167, 167);
+        }
+        .child {
+            height: 300px;
+            width: 300px;
+            background-color: rgb(36, 5, 40);
+        }
+        .grid-container {
+            display: grid;
+            padding: 50px;
+            /* grid-template-columns: repeat(3, 1fr); */
+            /* grid-template-columns: repeat(4, 200px);  */
+            background-color: rgb(23, 208, 218);
+        }
+        .children {
+            height: 250px;
+            width: 400px;
+            background-color: rgb(222, 10, 10);
+            border-radius: 10px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="row">
+        <div class="column">1</div>
+        <div class="column">1</div>
+        <div class="column">1</div>
+        <div class="column">1</div>
+    </div>
+    <div class="parent">
+        <div class="child">
+
+        </div>
+    </div>
+    <hr>
+    <div class="grid-container">
+        <div class="children"></div>
+    </div>
+</body>
+</html>

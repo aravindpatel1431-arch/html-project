@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer {
+            background-color: rgb(12, 71, 71);
+            height: 900px;
+            margin: 50px;
+            text-align: center;
+            display: flex;
+        }
+        .inner {
+            width: 80%;
+            background-image: linear-gradient(to right, #667eea, #764ba2);
+            height: 80%;
+            margin: auto;
+            border-radius: 20px;
+            box-shadow: 0 0 10px #fff, 0 0 20px #f48ee7d4;
+            border-width: 5px;
+            border-style: double;
+            border-color: rgb(7, 7, 160);
+            outline-offset: 20px;
+            outline-width: 5px;
+            outline-style: double;
+            outline-color: rgb(7, 7, 160);
+        }
+        .inner h1 {
+            text-align: center;
+            color: bisque;
+            text-shadow: 0 0 10px #fff, 0 0 20px #8ef4ecd4;
+            font-size: 50px;
+        }
+        .inner h2{
+            text-align: center;
+            color: rgb(151, 228, 187);
+            text-shadow: 0 0 10px #fff, 0 0 20px #e8c1aed4;
+            font-size: 20px;
+        }
+        .inner #weds {
+            font-size: 30px;
+            color: brown;
+            margin: 10px;
+            box-shadow: 0 0 10px #fff, 0 0 20px #e8c1aed4;
+        }
+        .inner #sizuka {
+            font-size: 50px;
+            color: darksalmon;
+            text-align: left;
+        }
+        .inner #sunio {
+            font-size: 50px;
+            color: darksalmon;
+            text-align: right;
+        }
+        .inner img{
+            height: 230px;
+            width: 200px;
+        }
+        .row {
+            display: flex;
+        }
+        .col-1 {
+            flex: 1;
+        }
+        .col-2 {
+            flex: 1;
+        }
+        .col-1 ul {
+            text-decoration: none;
+            list-style: none;
+            text-align: left;
+            color: aquamarine;
+            margin: auto;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-left: 20px;
+        }
+        .col-2 ul {
+            text-decoration: none;
+            list-style: none;
+            text-align: right;
+            color: aquamarine;
+            margin: auto;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-right: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="inner">
+            <h1>Wedding Invitation</h1>
+            <img src="static/img/2.png.png">
+            <hr>
+            <h2>
+                <span>Please Join Us to Celebrate</span>
+                <span>Date :05/march/2025</span>
+            </h2>
+            <h3>
+                <span id="sunio">Sunio</span><span id="weds">Weds</span><span id="sizuka">Sizuka</span>
+            </h3>
+            <div class="row">
+                <div class="col-1">
+                    <ul>
+                        <li>BRIDE: SIZUKA</li>
+                         <li>D/O OF SOMENE</li>
+                         <li>VADODRA GUJRAT</li>
+                    </ul>
+                </div>
+                <div class="col-2">
+                    <ul>
+                        <li>GROOM: SIZUKA</li>
+                         <li>D/O OF SOMENE</li>
+                         <li>VADODRA GUJRAT</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
